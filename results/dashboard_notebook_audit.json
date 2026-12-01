@@ -1,9 +1,9 @@
 {
-  "project_root": "C:\\Users\\dinow\\Desktop\\Team05_Analysis_V2\\Team05_Analysis_V2",
+  "scope_note": "Audit of an earlier version of this project package, run on 12 November 2026. The local project path has been removed.",
   "checks": "passed",
   "checked_at_local": "2026-11-12",
   "groups": [
-    "Correct root; reference V21, proposal and raw files unchanged",
+    "Correct project root; proposal and raw files unchanged",
     "Notebook schema, full execution, four equation sections and nine embedded images",
     "Sample counts, keys, CPI weights, income/RPP conversions and linked tuition",
     "Independent Q1 main/all sensitivity and Q2/Q3 refits; slopes, CI, p-values and units",

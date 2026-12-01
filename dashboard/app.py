@@ -500,7 +500,10 @@ app.index_string = """<!DOCTYPE html>
   .control label { display: block; font-size: 15px; color: #52514e; margin-bottom: 4px; font-weight: 600; }
   .control.wide { min-width: 320px; flex: 1; }
   .control > label { font-weight: 600; }
-  .control label:has(input) { display: inline-flex !important; align-items: center; font-size: 16px; font-weight: 400; color: #0b0b0b; margin-right: 12px; }
+  .control label:has(input):not(.dash-dropdown-option) { display: inline-flex !important; align-items: center; font-size: 16px; font-weight: 400; color: #0b0b0b; margin-right: 12px; }
+  .control .dash-dropdown-options { display: block; }
+  .control .dash-dropdown-option { display: flex !important; align-items: center; width: 100%; box-sizing: border-box; margin: 0; padding: 8px 12px; font-size: 16px; font-weight: 400; color: #0b0b0b; white-space: normal; }
+  .control .dash-dropdown-option input[type=radio] { display: none; }
   .control .Select-control, .control .Select-menu-outer { font-size: 16px; }
   .control .Select-value-label { white-space: normal !important; line-height: 1.4 !important; }
   .control .Select-control { min-height: 40px; }
